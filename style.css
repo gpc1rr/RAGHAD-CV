@@ -268,3 +268,18 @@ header h3 {
         height: auto;
     }
 }
+
+.project-link {
+    color: var(--primary-color);
+    margin-inline-end: 14px;
+}
+
+[dir="rtl"] .section h2 {
+    padding-left: 0;
+    padding-right: 12px;
+}
+
+[dir="rtl"] .section h2::before {
+    left: auto;
+    right: 0;
+}
